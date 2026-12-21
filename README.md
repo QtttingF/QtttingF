@@ -1,10 +1,15 @@
+> [!IMPORTANT]
+> **🟢 Actively looking for my next role — available to start now.**
+> Senior / Staff Product Designer roles on **B2B SaaS, data and AI products** · Remote or US-based (Athens, GA)
+> If your team is hiring, I'd love to talk: **[qtttingf@gmail.com](mailto:qtttingf@gmail.com)** · [LinkedIn](https://www.linkedin.com/in/qiting-fang/)
+
 ## Hi, I'm Qiting Fang (Ting) 👋
 
 **Senior Product Designer · B2B SaaS + IoT · Design-to-code with AI**
 
 I make complex, technical products feel simple. For 4+ years I was the sole product designer at [Butlr](https://www.butlr.com), a Series B startup building privacy-first thermal sensors, and I design *and* ship: my workflow goes from prototype straight to production pull requests, built with Claude.
 
-📍 Athens, GA · 🔎 Open to my next role on **B2B data and AI products**
+📍 Athens, GA · 🟢 **Open to work** — available immediately
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-qtttingf.com-111?style=flat-square)](https://www.qtttingf.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-qiting--fang-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/qiting-fang/)
@@ -66,5 +71,11 @@ Led onboarding for the 6-week relaunch of TikTok Creative Exchange and Creative 
 
 - **MFA, Products of Design** — School of Visual Arts, New York (2020–2022)
 - **BSc, Industrial Design** — Ningbo Institute of Technology, Zhejiang University (2015–2019) · exchange at Nottingham Trent University
+
+---
+
+### 📬 Hiring? Let's talk.
+
+I'm available now and can move quickly through interviews. Email **[qtttingf@gmail.com](mailto:qtttingf@gmail.com)** or message me on [LinkedIn](https://www.linkedin.com/in/qiting-fang/). Portfolio and case studies: **[qtttingf.com](https://www.qtttingf.com)**
 
 <sub>Still chasing the moment when everything just feels right.</sub>
