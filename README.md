@@ -20,7 +20,7 @@ I make complex, technical products feel simple. For 4+ years I was the sole prod
 
 ### ✨ Featured work
 
-**[Butlr CRE Dashboard 3.0 — Navigation Redesign](https://www.qtttingf.com)** · 2026
+**[Butlr CRE Dashboard 3.0 — Navigation Redesign](https://www.qtttingf.com/butlr-navigation)** · 2026
 Butlr was entering new markets and building several products at once, and the 2.0 navigation had no room for them. I led it end to end (product positioning, IA, design, and the front-end build with Claude) so every team could build in its own part of the product at the same time.
 
 ---
