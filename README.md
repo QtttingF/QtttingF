@@ -27,7 +27,7 @@ Butlr was entering new markets and building several products at once, and the 2.
 
 ### 💼 Experience
 
-**Butlr** — Remote · Sep 2022 – Present**
+**Butlr** — Remote · Sep 2022 – Present · 
 *Senior Product Designer (2026) · Product Designer II (2024–2026) · Product Designer (2022–2023)*
 
 - Led product design for all of Butlr's dashboards from Series A to Series B; partnered with the CPO on product vision and owned the CRE dashboard for enterprise customers including Snowflake, Walmart and Qualcomm.
