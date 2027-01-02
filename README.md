@@ -32,7 +32,7 @@ Butlr was entering new markets and building several products at once, and the 2.
 
 - Led product design for all of Butlr's dashboards from Series A to Series B; partnered with the CPO on product vision and owned the CRE dashboard for enterprise customers including Snowflake, Walmart and Qualcomm.
 - Led **3 redesigns** of the CRE dashboard as Butlr grew from ~1,000 installed sensors to **30,000+ across 22 countries**.
-- Built **Butlr Care from 0 to 1**, taking Butlr from commercial real estate into senior care: web & mobile experience around caregiver alerts and an event replay of what happened before and after a resident incident. Piloting in the US and Asia.
+- Built **Butlr Care from 0 to 1**, taking Butlr from commercial real estate into senior care: web & mobile experience around caregiver alerts and an event replay of what happened before and after a resident incident.
 - Built an **AI-native design-to-code workflow** with Claude, from prototype to production PRs: a feature goes from idea to launch in **2–3 days** instead of a week of design before engineering starts.
 - Turned the design system into a **shared AI skill** so AI tools generate on-brand UI.
 - Designed and maintained Butlr's marketing website, carrying the product's visual language into the brand.
